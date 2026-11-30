@@ -240,10 +240,10 @@ MORE_GUIDES = [
                            ("/en/for/dogs/", "Wagbook for your dog")]},
         "nl": {
             "slug": "gezond-gewicht-hond-kat",
-            "title": "Gezond gewicht van je hond of kat: zo check je het | Kwispelboek",
+            "title": "Gezond gewicht van je kat of hond: zo check je het | Kwispelboek",
             "h1": "Heeft je hond of kat een gezond gewicht? Zo check je het",
             "short": "Gezond gewicht",
-            "desc": "Met de Body Condition Score van de WSAVA zie je of je hond of kat te dun, ideaal of te zwaar is. Uitleg per score, een tabel en tips om bij te houden.",
+            "desc": "Heeft je kat of hond een gezond gewicht? Met de Body Condition Score van de WSAVA (1 tot 9) zie je of je dier te dun, ideaal of te zwaar is. Tabel per score, FAQ en tips.",
             "intro": "Dierenartsen kijken niet alleen naar de weegschaal, maar ook naar de lichaamsconditie: de Body Condition Score (BCS). De wereldwijde dierenartsenorganisatie WSAVA gebruikt een schaal van 1 tot 9. Een hond zit ideaal op 4 of 5, een kat op 5. Bij een ideale score voel je de ribben zonder dat er te veel vet over zit, en zie je van bovenaf een taille achter de ribben.",
             "table": (["Score", "Hond (WSAVA)", "Kat (WSAVA)"], [
                 ["1–3: te dun", "Ribben, wervels en bekken goed zichtbaar of makkelijk voelbaar; geen voelbaar vet", "Ribben zichtbaar of makkelijk voelbaar; weinig tot geen vet"],
@@ -272,6 +272,7 @@ MORE_GUIDES = [
             ],
             "faq": [
                 ("Wat is een gezond gewicht voor mijn hond?", "Dat verschilt per hond. Kijk daarom ook naar de Body Condition Score: op de schaal van de WSAVA is 4 of 5 ideaal voor een hond. Je dierenarts kan een streefgewicht geven."),
+                ("Hoeveel hoort een volwassen kat te wegen?", "Daar is geen vast getal voor: het gezonde gewicht verschilt per kat. Daarom kijken dierenartsen naar de Body Condition Score; op de schaal van de WSAVA is 5 ideaal voor een kat. Weeg je kat op een vast moment en vraag je dierenarts naar een streefgewicht."),
                 ("Hoe weet ik of mijn kat te dik is?", "Bij een ideale kat (score 5) zie je een taille achter de ribben en voel je de ribben onder een dun laagje vet. Voel je de ribben moeilijk en is de buik rond, dan zit je kat boven het ideaal."),
                 ("Wat betekent een Body Condition Score van 7?", "Op de 9-puntsschaal van de WSAVA zit 7 duidelijk boven het ideaal: de ribben zijn moeilijk voelbaar, er zit vet op de rug en de taille is weg of nauwelijks te zien."),
                 ("Hoe vaak moet ik mijn huisdier wegen?", "Daar is geen vaste regel voor. Weeg regelmatig op een vast moment, zodat je veranderingen ziet, en vraag je dierenarts hoe vaak het voor jouw dier zinvol is."),
@@ -313,6 +314,7 @@ MORE_GUIDES = [
             ],
             "faq": [
                 ("What is a healthy weight for my dog?", "It differs per dog. So also look at the Body Condition Score: on the WSAVA scale, 4 or 5 is ideal for a dog. Your vet can give a target weight."),
+                ("How much should an adult cat weigh?", "There is no single number: a healthy weight differs per cat. That is why vets look at the Body Condition Score; on the WSAVA scale, 5 is ideal for a cat. Weigh your cat at a fixed moment and ask your vet for a target weight."),
                 ("How do I know if my cat is overweight?", "In an ideal cat (score 5) you see a waist behind the ribs and feel the ribs under a thin layer of fat. If the ribs are hard to feel and the belly is round, your cat is above ideal."),
                 ("What does a Body Condition Score of 7 mean?", "On the WSAVA 9-point scale, 7 is clearly above ideal: the ribs are hard to feel, there is fat on the back and the waist is gone or barely visible."),
                 ("How often should I weigh my pet?", "There is no fixed rule. Weigh regularly at a fixed moment so you see changes, and ask your vet how often makes sense for your pet."),
