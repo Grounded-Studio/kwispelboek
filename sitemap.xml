@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://kwispelboek.app/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/"/>
@@ -16,77 +16,84 @@
   </url>
   <url>
     <loc>https://kwispelboek.app/blog/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/blog/"/>
   </url>
   <url>
+    <loc>https://kwispelboek.app/blog/wie-heeft-de-hond-al-gevoerd/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/blog/wie-heeft-de-hond-al-gevoerd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/blog/who-fed-the-dog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/blog/who-fed-the-dog/"/>
+  </url>
+  <url>
     <loc>https://kwispelboek.app/blog/qr-code-halsband-hond-kat/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/blog/qr-code-halsband-hond-kat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/blog/qr-code-pet-collar-tag/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/blog/qr-code-pet-collar-tag/"/>
   </url>
   <url>
     <loc>https://kwispelboek.app/blog/grasaren-hond/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/blog/grasaren-hond/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/blog/grass-awns-dogs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/blog/grass-awns-dogs/"/>
   </url>
   <url>
     <loc>https://kwispelboek.app/blog/blauwalg-hond/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/blog/blauwalg-hond/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/blog/blue-green-algae-dogs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/blog/blue-green-algae-dogs/"/>
   </url>
   <url>
     <loc>https://kwispelboek.app/blog/herfstgevaren-hond/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/blog/herfstgevaren-hond/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/blog/autumn-dangers-dogs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/blog/autumn-dangers-dogs/"/>
   </url>
   <url>
     <loc>https://kwispelboek.app/blog/winter-huisdier-strooizout-kerst/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/blog/winter-huisdier-strooizout-kerst/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/blog/winter-pets-road-salt-christmas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/blog/winter-pets-road-salt-christmas/"/>
   </url>
   <url>
     <loc>https://kwispelboek.app/blog/vuurwerkangst-hond-kat/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/blog/vuurwerkangst-hond-kat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/blog/fear-of-fireworks-dog-cat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/blog/fear-of-fireworks-dog-cat/"/>
   </url>
   <url>
     <loc>https://kwispelboek.app/blog/hond-hitte-oververhitting/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/blog/hond-hitte-oververhitting/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/blog/dogs-and-heat-overheating/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/blog/dogs-and-heat-overheating/"/>
   </url>
   <url>
     <loc>https://kwispelboek.app/blog/afscheid-nemen-van-je-huisdier/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/blog/afscheid-nemen-van-je-huisdier/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/blog/saying-goodbye-to-your-pet/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/blog/saying-goodbye-to-your-pet/"/>
   </url>
   <url>
     <loc>https://kwispelboek.app/blog/medicijnen-geven-aan-je-huisdier/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/blog/medicijnen-geven-aan-je-huisdier/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/blog/giving-your-pet-medication/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/blog/giving-your-pet-medication/"/>
   </url>
   <url>
     <loc>https://kwispelboek.app/blog/wat-bijhouden-voor-de-dierenarts/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/blog/wat-bijhouden-voor-de-dierenarts/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/blog/what-to-keep-for-the-vet/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/blog/what-to-keep-for-the-vet/"/>
