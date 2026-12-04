@@ -18,7 +18,7 @@ import extra  # noqa: E402
 import guides  # noqa: E402
 ARTICLES = [a for a in ARTICLES if a["key"] not in guides.MOVED]  # these topics live on as guides
 
-CSS_V = "7"
+CSS_V = "8"
 
 MONTHS = {"nl": ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"],
           "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]}
@@ -59,6 +59,7 @@ T = {
   "name": "Kwispelboek", "other": "en", "path": "/", "privacy": "/privacy/",
   "title": "Kwispelboek – Huisdier logboek voor hond, kat & meer",
   "desc": "Vaccinaties, ontworming, medicijnen en dierenartsbezoeken van al je huisdieren op één plek, met herinneringen op tijd. Zonder account, gratis voor Android.",
+  "menu_open": "Menu openen", "menu_close": "Menu sluiten", "menu_play": "Gratis in Google Play",
   "nav": [("#functies", "Functies"), ("#schermen", "Screenshots"), ("#pro", "Prijzen"), ("#faq", "Vragen"), ("/hulpmiddelen/", "Hulpmiddelen"), ("/blog/", "Blog")],
   "h1": 'Kwispelboek – huisdier logboek &amp; vaccinatieherinnering',
   "slogan": 'Zorg voor je maatje,<br><span class="accent">zonder iets te vergeten</span>',
@@ -180,6 +181,7 @@ T = {
   "name": "Wagbook", "other": "nl", "path": "/en/", "privacy": "/en/privacy/",
   "title": "Wagbook – Pet health log for dogs, cats & more",
   "desc": "Vaccinations, deworming, medication and vet visits for all your pets in one place, with reminders on time. No account. Free on Google Play for Android.",
+  "menu_open": "Open menu", "menu_close": "Close menu", "menu_play": "Free on Google Play",
   "nav": [("#features", "Features"), ("#screens", "Screenshots"), ("#pro", "Pricing"), ("#faq", "FAQ"), ("/en/tools/", "Tools"), ("/en/blog/", "Blog")],
   "h1": 'Wagbook – pet health log &amp; vaccination reminder app',
   "slogan": 'Care for your buddy,<br><span class="accent">without forgetting a thing</span>',
@@ -385,9 +387,26 @@ def head(lang, title, desc, path, alt_path, og, extra=""):
 """
 
 
+def menu_links(lang, home):
+    """Everything in the mobile menu: the home page sections, then the other pages."""
+    t = T[lang]
+    items = [(h if home else t["path"] + h, l) for h, l in t["nav"] if h.startswith("#")]
+    items += [
+        (guides.TX[lang]["path"], guides.TX[lang]["name"]),
+        (BLOG_T[lang]["path"], "Blog"),
+        (extra.TX[lang]["tools_path"], extra.TX[lang]["tools"]),
+        (extra.TX[lang]["species_path"], extra.TX[lang]["species"]),
+        (extra.TX[lang]["lists_path"], extra.TX[lang]["lists"]),
+        ("/video/" if lang == "nl" else "/en/video/", "Video"),
+    ]
+    return items
+
+
 def header(lang, path_here, path_other, nav=True):
     t = T[lang]
     links = "".join(f'<a href="{h}">{escape(l)}</a>' for h, l in t["nav"]) if nav else ""
+    menu = "".join(f'<a href="{h}">{escape(l)}</a>' for h, l in menu_links(lang, nav))
+    play = f'<a class="btn btn-primary menu-play" href="{PLAY_URL}&amp;hl={t["hl"]}" rel="noopener">{escape(t["menu_play"])}</a>'
     nl_href, en_href = (path_here, path_other) if lang == "nl" else (path_other, path_here)
     cur_nl = ' aria-current="true"' if lang == "nl" else ""
     cur_en = ' aria-current="true"' if lang == "en" else ""
@@ -398,7 +417,9 @@ def header(lang, path_here, path_other, nav=True):
     <a class="brand" href="{t['path']}"><img src="/assets/img/icon.webp" alt="" width="36" height="36">{t['name']}</a>
     <nav class="nav" aria-label="Menu">{links}</nav>
     <div class="lang" role="group" aria-label="{t['switch_label']}"><a href="{nl_href}" hreflang="nl" lang="nl"{cur_nl}>NL</a><a href="{en_href}" hreflang="en" lang="en"{cur_en}>EN</a></div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="{escape(t['menu_open'])}" data-open="{escape(t['menu_open'])}" data-close="{escape(t['menu_close'])}"><span></span><span></span><span></span></button>
   </div>
+  <nav class="menu" id="menu" aria-label="Menu" hidden>{menu}{play}</nav>
 </header>
 """
 
@@ -424,6 +445,14 @@ def footer(lang):
     <nav aria-label="Footer"><a href="{guides.TX[lang]['path']}">{guides.TX[lang]['name']}</a><a href="{BLOG_T[lang]['path']}">Blog</a><a href="{extra.TX[lang]['tools_path']}">{extra.TX[lang]['tools']}</a><a href="{extra.TX[lang]['species_path']}">{extra.TX[lang]['species']}</a><a href="{extra.TX[lang]['lists_path']}">{extra.TX[lang]['lists']}</a><a href="{'/video/' if lang == 'nl' else '/en/video/'}">Video</a><a href="{t['privacy']}">{t['foot_privacy']}</a><a href="mailto:{MAIL}">{t['foot_contact']}</a><a href="https://grounded-studio.app/">Grounded Studio</a></nav>
   </div>
 </footer>
+<script>
+(function(){{var b=document.querySelector('.menu-btn'),m=document.getElementById('menu');if(!b||!m)return;
+function set(o){{b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?b.dataset.close:b.dataset.open);m.hidden=!o;document.documentElement.classList.toggle('menu-open',o)}}
+b.addEventListener('click',function(){{set(b.getAttribute('aria-expanded')!=='true')}});
+m.addEventListener('click',function(e){{if(e.target.closest('a'))set(false)}});
+document.addEventListener('keydown',function(e){{if(e.key==='Escape')set(false)}});
+window.addEventListener('resize',function(){{if(window.innerWidth>820)set(false)}});}})();
+</script>
 <script>
 (function(){{var h=document.getElementById('top');function s(){{h.classList.toggle('scrolled',window.scrollY>8)}}s();window.addEventListener('scroll',s,{{passive:true}});
 try{{document.querySelectorAll('.lang a').forEach(function(a){{a.addEventListener('click',function(){{localStorage.setItem('kb-lang',a.getAttribute('hreflang'))}})}})}}catch(e){{}}}})();

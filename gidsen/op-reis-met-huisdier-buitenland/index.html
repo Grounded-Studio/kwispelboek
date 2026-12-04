@@ -16,7 +16,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/nunito-black.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/nunito-semibold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=7">
+<link rel="stylesheet" href="/assets/site.css?v=8">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kwispelboek">
 <meta property="og:locale" content="nl_NL">
@@ -52,7 +52,9 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
     <a class="brand" href="/"><img src="/assets/img/icon.webp" alt="" width="36" height="36">Kwispelboek</a>
     <nav class="nav" aria-label="Menu"></nav>
     <div class="lang" role="group" aria-label="Taal"><a href="/gidsen/op-reis-met-huisdier-buitenland/" hreflang="nl" lang="nl" aria-current="true">NL</a><a href="https://wagbook.app/guides/travelling-abroad-with-pet/" hreflang="en" lang="en">EN</a></div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu openen" data-open="Menu openen" data-close="Menu sluiten"><span></span><span></span><span></span></button>
   </div>
+  <nav class="menu" id="menu" aria-label="Menu" hidden><a href="/#functies">Functies</a><a href="/#schermen">Screenshots</a><a href="/#pro">Prijzen</a><a href="/#faq">Vragen</a><a href="/gidsen/">Gidsen</a><a href="/blog/">Blog</a><a href="/hulpmiddelen/">Hulpmiddelen</a><a href="/voor/">Per diersoort</a><a href="/checklists/">Checklists</a><a href="/video/">Video</a><a class="btn btn-primary menu-play" href="https://play.google.com/store/apps/details?id=groundedstudio.kwispelboek.app&amp;hl=nl" rel="noopener">Gratis in Google Play</a></nav>
 </header>
 <main id="main" class="legal article">
 <nav class="crumbs" aria-label="Kruimelpad"><ol><li><a href="/">Kwispelboek</a></li><li><a href="/gidsen/">Gidsen</a></li><li><span aria-current="page">Op reis met je huisdier</span></li></ol></nav>
@@ -83,6 +85,14 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
     <nav aria-label="Footer"><a href="/gidsen/">Gidsen</a><a href="/blog/">Blog</a><a href="/hulpmiddelen/">Hulpmiddelen</a><a href="/voor/">Per diersoort</a><a href="/checklists/">Checklists</a><a href="/video/">Video</a><a href="/privacy/">Privacy</a><a href="mailto:contact@grounded-studio.app">Contact</a><a href="https://grounded-studio.app/">Grounded Studio</a></nav>
   </div>
 </footer>
+<script>
+(function(){var b=document.querySelector('.menu-btn'),m=document.getElementById('menu');if(!b||!m)return;
+function set(o){b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?b.dataset.close:b.dataset.open);m.hidden=!o;document.documentElement.classList.toggle('menu-open',o)}
+b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});
+m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+window.addEventListener('resize',function(){if(window.innerWidth>820)set(false)});})();
+</script>
 <script>
 (function(){var h=document.getElementById('top');function s(){h.classList.toggle('scrolled',window.scrollY>8)}s();window.addEventListener('scroll',s,{passive:true});
 try{document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){localStorage.setItem('kb-lang',a.getAttribute('hreflang'))})})}catch(e){}})();
