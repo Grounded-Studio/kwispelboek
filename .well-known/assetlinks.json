@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "groundedstudio.kwispelboek.app",
+      "sha256_cert_fingerprints": [
+        "30:04:95:22:E5:1B:6F:DB:45:E0:F5:8C:3D:3C:F5:83:B7:A0:76:9F:BE:CB:68:13:C3:32:61:41:78:8A:A4:6F",
+        "0A:F1:86:62:75:CF:D6:D4:6B:F1:25:0C:8A:7F:3F:AC:5B:A4:8F:03:82:80:F3:27:49:C6:00:7D:81:D9:0F:43",
+        "2F:83:73:9A:56:1F:66:D4:EF:D1:79:26:8B:97:DB:5C:76:88:98:0C:9A:11:49:D0:7C:C8:F2:2F:D3:99:77:CA"
+      ]
+    }
+  }
+]

@@ -1,0 +1,2 @@
+# GitHub Pages skips folders that start with a dot; Android needs this one.
+include: [".well-known"]

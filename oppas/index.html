@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Uitnodiging om op te passen · Kwispelboek</title>
+<link rel="icon" href="/favicon-32.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
+background:linear-gradient(#3A8EB5,#174458);color:#1C2B36;font-family:Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:600;line-height:1.55}
+.card{background:#fff;border-radius:28px;max-width:440px;width:100%;padding:30px 26px 26px;text-align:center;box-shadow:0 24px 60px -20px rgba(0,0,0,.45)}
+.brand{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:900;font-size:1.25rem;margin-bottom:8px}
+.brand img{width:40px;height:40px;border-radius:10px}
+.kw{width:120px;height:120px;margin:6px auto 4px;display:block}
+h1{font-size:1.5rem;line-height:1.25;margin:6px 0 10px;font-weight:900}
+p{margin:0 0 14px;color:#3d4d59}
+.btn{display:block;background:#FFB627;color:#1C2B36;font-weight:900;font-size:1.15rem;text-decoration:none;padding:16px;border-radius:999px;margin:18px 0 12px}
+.btn:active{background:#F2A300}
+.small{font-size:.92rem;color:#5B6B78}
+.alt{font-weight:800;color:#2B7A9E}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="brand"><img src="/assets/img/icon.webp" alt="">Kwispelboek</div>
+  <img class="kw" src="/assets/img/kwispel-party.svg" alt="">
+  <h1>Je bent uitgenodigd om op te passen</h1>
+  <div id="ok" hidden>
+    <p>Het baasje heeft alles al voor je klaargezet in Kwispelboek: wat er elke dag moet gebeuren, de dierenarts en de noodnummers.</p>
+    <div id="android">
+      <a id="open" class="btn" href="#">Open Kwispelboek</a>
+      <p class="small">Heb je Kwispelboek nog niet? Dan ga je eerst naar Google Play. Installeer de app en open hem: alles staat dan vanzelf klaar. Gratis en zonder account.</p>
+      <p class="small">Na de laatste oppasdag wist de app alles vanzelf van je telefoon.</p>
+      <p class="small"><a id="play" class="alt" href="#">Naar Google Play</a></p>
+    </div>
+  </div>
+  <p id="ios" class="small" hidden>Kwispelboek is er voor Android. Open deze link op de Android-telefoon van de oppas.</p>
+  <p id="bad" hidden>Deze link is niet compleet. Vraag het baasje om de uitnodiging nog een keer te sturen.</p>
+</main>
+<script>
+(function(){
+  // The invitation is after the #: browsers never send that part to this website.
+  var c=(location.hash||'').replace(/[^A-Za-z0-9]/g,'').toUpperCase();
+  if(!/^[A-HJ-NP-Z2-9]{24}$/.test(c)){document.getElementById('bad').hidden=false;return}
+  var pkg='groundedstudio.kwispelboek.app';
+  // Installed later via this link: Google Play hands the invitation to the app.
+  var play='https://play.google.com/store/apps/details?id='+pkg+'&hl=nl&referrer='+encodeURIComponent('sit='+c);
+  var intent='intent://sitter/'+c+'#Intent;scheme=kwispelboek;package='+pkg+';S.browser_fallback_url='+encodeURIComponent(play)+';end';
+  var android=/Android/i.test(navigator.userAgent);
+  document.getElementById('ok').hidden=false;
+  document.getElementById('play').href=play;
+  var open=document.getElementById('open');
+  if(android){
+    open.href=intent;
+    // Straight to the app (or to Google Play when it isn't installed yet).
+    setTimeout(function(){location.href=intent},400);
+  }else{
+    document.getElementById('android').hidden=true;
+    document.getElementById('ios').hidden=false;
+  }
+})();
+</script>
+</body>
+</html>
