@@ -43,7 +43,7 @@ EN_SITE = SITE.parent / "wagbook-site"
 # Real reviews only, supplied by the owner: [("quote", "name, place"), ...]. Empty list = no section.
 REVIEWS = {"nl": [], "en": []}
 
-UPDATED = {"nl": "17 november 2026", "en": "17 November 2026"}
+UPDATED = {"nl": "5 december 2026", "en": "5 December 2026"}
 MAIL = "contact@grounded-studio.app"
 
 PLAY_URL = "https://play.google.com/store/apps/details?id=groundedstudio.kwispelboek.app"
@@ -102,7 +102,7 @@ T = {
    ("🩺", "sage", "Spreekkamer", "Alles wat de dierenarts wil zien op één rustig scherm, met de vragen die je vooraf opschreef om af te vinken.", False),
    ("💶", "amber", "Kosten", "Zie wat je dieren kosten, per maand en per soort.", False),
    ("🏅", "sage", "Mijlpalen", "17 glimmende badges per dier om te verdienen, in een eigen prijzenkast.", False),
-   ("🤝", "", "Oppas-modus", "De oppas krijgt de app voor even, met alleen wat er vandaag moet gebeuren. Jij ziet wat er gedaan is.", False),
+   ("🤝", "", "Oppas-modus", "Stuur de oppas een uitnodiging via WhatsApp of laat een QR-code scannen. Geen code, geen account: de oppas ziet alleen wat er vandaag moet gebeuren, en jij krijgt een seintje als er iets is afgevinkt. Na de laatste dag wist de app alles vanzelf.", False),
    ("📲", "amber", "Snelkoppelingen", "Houd het icoon ingedrukt voor Noteren, Vandaag of je dierenarts bellen.", False),
    ("🥣", "amber", "Voerlijst", "Vul in hoe groot de zak is en hoeveel je dier per dag eet. Je ziet hoeveel dagen het nog duurt en krijgt op tijd een seintje om nieuw voer te halen.", False),
    ("📦", "sage", "Voorraad medicijnen", "Houd bij hoeveel tabletten of pipetten je nog in huis hebt. Elke keer afvinken telt er één af, en je krijgt op tijd een seintje om nieuwe te halen.", False),
@@ -224,7 +224,7 @@ T = {
    ("🩺", "sage", "Vet room", "Everything the vet wants to see on one calm screen, with the questions you wrote down beforehand to tick off.", False),
    ("💶", "amber", "Costs", "See what your pets cost, per month and per kind.", False),
    ("🏅", "sage", "Milestones", "17 shiny badges per pet to earn, in their own trophy cabinet.", False),
-   ("🤝", "", "Sitter mode", "The sitter gets the app for a while, with just what needs doing today. You see what was done.", False),
+   ("🤝", "", "Sitter mode", "Send the sitter an invitation on WhatsApp or let them scan a QR code. No code, no account: the sitter sees just what needs doing today, and you get a heads-up when something is ticked off. After the last day, the app clears everything by itself.", False),
    ("📲", "amber", "Shortcuts", "Press and hold the icon for Log, Today or calling your vet.", False),
    ("🥣", "amber", "Food list", "Enter the bag size and how much your pet eats per day. See how many days are left and get a heads-up in time to buy new food.", False),
    ("📦", "sage", "Medicine supply", "Keep track of how many tablets or pipettes you have at home. Every tick takes one off, and you get a heads-up in time to get more.", False),
@@ -311,7 +311,7 @@ PRIVACY = {
   "sections": [
    ("Wie zijn wij", ["Kwispelboek (in het Engels: Wagbook) is een app van Grounded Studio uit Nederland. Voor vragen over privacy kun je mailen naar <a href=\"mailto:%s\">%s</a>." % (MAIL, MAIL)]),
    ("Opgeslagen op je telefoon", ["Je hebt geen account nodig. Alles wat je invoert, zoals dieren, vaccinaties, medicijnen, dierenartsbezoeken, gewicht, reizen, foto’s en je eigen naam en telefoonnummer, wordt op deze telefoon opgeslagen. Gebruik je Samen bijhouden en scannen met AI niet, dan gaat er niets naar ons toe."]),
-   ("Samen bijhouden (optioneel)", ["Als je zelf kiest om telefoons te koppelen, stuurt de app je dieren, taken, medicijnen, gewicht, dierenartsbezoeken, reizen, voer en dagboek naar onze server (Cloudflare, in Europa), zodat je andere telefoons ze kunnen ophalen. Alles wordt op je telefoon versleuteld (AES-256) met een sleutel die alleen in jullie koppelcode zit. Wij en Cloudflare kunnen de inhoud dus niet lezen. De server bewaart per regel alleen een willekeurige id, het tijdstip van de wijziging en het versleutelde blok. Foto’s, je instellingen en meldingen blijven op elke telefoon apart en gaan nooit naar de server."]),
+   ("Samen bijhouden (optioneel)", ["Als je zelf kiest om telefoons te koppelen, stuurt de app je dieren, taken, medicijnen, gewicht, dierenartsbezoeken, reizen, voer en dagboek naar onze server (Cloudflare, in Europa), zodat je andere telefoons ze kunnen ophalen. Alles wordt op je telefoon versleuteld (AES-256) met een sleutel die alleen in jullie koppelcode zit. Wij en Cloudflare kunnen de inhoud dus niet lezen. De server bewaart per regel alleen een willekeurige id, het tijdstip van de wijziging en het versleutelde blok. Foto’s, je instellingen en meldingen blijven op elke telefoon apart en gaan nooit naar de server.", "Nodig je een oppas uit met een link, dan staat de koppelcode in de link achter het #-teken. Dat deel stuurt een browser nooit naar onze website. Installeert de oppas de app via die link, dan geeft Google Play de uitnodiging één keer door aan de app, zodat de oppas geen code hoeft in te typen. Wij krijgen daar niets van te zien."]),
    ("Geen advertenties, geen tracking", ["De app toont geen advertenties, bevat geen analytics of tracking en gebruikt geen advertentie-ID."]),
    ("Herinneringen en widget", ["Herinneringen worden op je telefoon zelf ingepland. De widget op je beginscherm toont gegevens uit de app op je eigen telefoon. Daarvoor wordt niets naar ons verstuurd."]),
    ("Delen en PDF’s", ["Een PDF (bijvoorbeeld voor de dierenarts of de oppas), een vermist-poster of een back-upbestand gaat alleen naar de plek waar jij het zelf naartoe stuurt of opslaat. Staat de Android-back-up aan in je telefooninstellingen, dan kan Android ook een kopie van de app-gegevens in je eigen Google-account bewaren."]),
@@ -334,7 +334,7 @@ PRIVACY = {
   "sections": [
    ("Who we are", ["Wagbook (Kwispelboek in Dutch) is an app by Grounded Studio from the Netherlands. For privacy questions, email <a href=\"mailto:%s\">%s</a>." % (MAIL, MAIL)]),
    ("Stored on your phone", ["You don’t need an account. Everything you enter, such as pets, vaccinations, medication, vet visits, weights, trips, photos and your own name and phone number, is stored on this phone. If you don’t use Share with your household or AI scanning, nothing is sent to us."]),
-   ("Share with your household (optional)", ["If you choose to link phones, the app sends your pets, tasks, medication, weights, vet visits, trips, food and diary to our server (Cloudflare, in Europe) so your other phones can fetch them. Everything is encrypted on your phone (AES-256) with a key that only exists in your household code. So we and Cloudflare cannot read the contents. Per item the server only keeps a random id, the time of the change and the encrypted block. Photos, your settings and reminders stay separate on each phone and never go to the server."]),
+   ("Share with your household (optional)", ["If you choose to link phones, the app sends your pets, tasks, medication, weights, vet visits, trips, food and diary to our server (Cloudflare, in Europe) so your other phones can fetch them. Everything is encrypted on your phone (AES-256) with a key that only exists in your household code. So we and Cloudflare cannot read the contents. Per item the server only keeps a random id, the time of the change and the encrypted block. Photos, your settings and reminders stay separate on each phone and never go to the server.", "If you invite a sitter with a link, the household code sits in the link after the # sign. A browser never sends that part to our website. If the sitter installs the app through that link, Google Play passes the invitation on to the app once, so the sitter doesn’t have to type a code. We don’t see any of it."]),
    ("No ads, no tracking", ["The app shows no ads, contains no analytics or tracking, and does not use the advertising ID."]),
    ("Reminders and widget", ["Reminders are scheduled on your phone itself. The home screen widget shows data from the app on your own phone. Nothing is sent to us for this."]),
    ("Sharing and PDFs", ["A PDF (for example for the vet or a pet sitter), a missing poster or a backup file goes only where you send or save it yourself. If Android backup is switched on in your phone settings, Android may also keep a copy of the app data in your own Google account."]),
