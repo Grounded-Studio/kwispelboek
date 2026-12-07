@@ -91,9 +91,9 @@ TOOLS = [
  },
  {
   "key": "food", "emoji": "🥣",
-  "nl": {"slug": "voercalculator", "title": "Voercalculator: hoe lang doe je met een zak voer?",
+  "nl": {"slug": "voercalculator", "title": "Voercalculator hond en kat: hoe lang doe je met een zak voer?",
          "short": "Voercalculator",
-         "desc": "Bereken hoeveel dagen een zak voer meegaat, wanneer hij op is en wat het voer per dag en per maand kost.",
+         "desc": "Gratis voercalculator voor hond en kat: vul de zak (kg) en grammen per dag in en zie meteen hoeveel dagen het voer meegaat, wanneer het op is en wat het per dag en per maand kost.",
          "intro": "Vul in hoe groot de zak is en hoeveel je dier per dag eet. Dan zie je meteen hoe lang je ermee doet, wanneer je nieuw voer moet halen en wat het per dag kost."},
   "en": {"slug": "food-calculator", "title": "Food calculator: how long does a bag of food last?",
          "short": "Food calculator",

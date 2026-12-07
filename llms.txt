@@ -37,7 +37,7 @@
 ## Tools, species pages and checklists (Dutch)
 - [Hoe oud is je hond of kat in mensenjaren?](https://kwispelboek.app/hulpmiddelen/leeftijd-in-mensenjaren/): Reken de leeftijd van je hond of kat om naar mensenjaren, met een tabel van hondenjaren en kattenjaren van 1 tot 16 jaar. Voor honden telt ook de grootte mee.
 - [Wanneer mag je op reis? De 21-dagenregel berekenen](https://kwispelboek.app/hulpmiddelen/21-dagenregel/): Bereken vanaf welke dag je hond, kat of fret binnen de EU de grens over mag na een eerste rabiësvaccinatie.
-- [Voercalculator: hoe lang doe je met een zak voer?](https://kwispelboek.app/hulpmiddelen/voercalculator/): Bereken hoeveel dagen een zak voer meegaat, wanneer hij op is en wat het voer per dag en per maand kost.
+- [Voercalculator hond en kat: hoe lang doe je met een zak voer?](https://kwispelboek.app/hulpmiddelen/voercalculator/): Gratis voercalculator voor hond en kat: vul de zak (kg) en grammen per dag in en zie meteen hoeveel dagen het voer meegaat, wanneer het op is en wat het per dag en per maand kost.
 - [Kwispelboek voor je hond: vaccinaties en ontworming](https://kwispelboek.app/voor/hond/): Houd de zorg voor je hond bij: cocktail-enting, leptospirose, kennelhoest, rabiës, ontworming, vlooien en teken, gewicht en voer. Met herinneringen op tijd.
 - [Kwispelboek voor je kat: vaccinaties, ontworming en meer](https://kwispelboek.app/voor/kat/): Houd de zorg voor je kat bij: kattenziekte en niesziekte, FeLV, rabiës, ontworming, vlooien, gewicht en voer. Met herinneringen op tijd.
 - [Kwispelboek voor je konijn: vaccinatie, gewicht en meer](https://kwispelboek.app/voor/konijn/): Houd de zorg voor je konijn bij: de jaarlijkse vaccinatie tegen myxomatose en RHD, ontworming, gewicht, voer en dierenartsbezoeken.
