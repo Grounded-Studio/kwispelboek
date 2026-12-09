@@ -470,6 +470,29 @@ def phone(img, alt, cls="", w=540, h=1205, eager=False):
     return f'<div class="phone {cls}"><img src="/assets/img/{img}.webp" alt="{escape(alt)}" width="{w}" height="{h}" {load} decoding="async"></div>'
 
 
+def home_guides(lang):
+    """Homepage block linking every guide, species page and checklist (internal links for indexing)."""
+    ex = sys.modules["extra"]
+    gt = guides.TX[lang]
+    head = {"nl": ("Gidsen", "Antwoorden voor baasjes", "Heldere antwoorden over vaccineren, ontwormen, vlooien en meer, met de bron erbij.", "Per diersoort", "Checklists", "Alle gidsen"),
+            "en": ("Guides", "Answers for pet owners", "Clear answers about vaccinations, deworming, fleas and more, with the source included.", "Per species", "Checklists", "All guides")}[lang]
+    cards = "".join(f'<a class="post-card" href="{guides.p_guide(lang, g)}"><span class="post-ico" aria-hidden="true">{g["emoji"]}</span>'
+                    f'<h3 style="margin:0;font-size:1.05rem">{escape(g[lang]["h1"])}</h3><span class="post-meta">{gt["open"]} →</span></a>'
+                    for g in guides.GUIDES)
+    sp = " · ".join(f'<a href="{ex.p_species(lang, s_)}">{s_["emoji"]} {escape(s_[lang]["h1"])}</a>' for s_ in ex.SPECIES)
+    cl = " · ".join(f'<a href="{ex.p_list(lang, c)}">{c["emoji"]} {escape(c[lang]["h1"])}</a>' for c in ex.CHECKLISTS)
+    return f"""<section id="{'gidsen' if lang == 'nl' else 'guides'}" style="padding-top:40px">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">{head[0]}</span><h2>{escape(head[1])}</h2><p class="lead">{escape(head[2])}</p></div>
+    <div class="post-grid">{cards}</div>
+    <p style="margin-top:24px"><strong>{head[3]}:</strong> {sp}</p>
+    <p><strong>{head[4]}:</strong> {cl}</p>
+    <p><a href="{gt['path']}">{head[5]} →</a></p>
+  </div>
+</section>
+"""
+
+
 def home(lang):
     t = T[lang]
     other = T[t["other"]]
@@ -614,7 +637,7 @@ def home(lang):
 </section>
 
 {reviews}
-<section id="faq" style="padding-top:40px">
+{home_guides(lang)}<section id="faq" style="padding-top:40px">
   <div class="wrap">
     <div class="head"><span class="eyebrow">{t['faq_eyebrow']}</span><h2>{escape(t['faq_title'])}</h2></div>
     <div class="faq">{faq}</div>
