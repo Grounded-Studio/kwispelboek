@@ -352,6 +352,9 @@ PRIVACY = {
 
 
 def head(lang, title, desc, path, alt_path, og, extra=""):
+    # Drop " | brand" when the full title would get cut off in search results
+    if len(title) > 60 and " | " in title:
+        title = title.rsplit(" | ", 1)[0]
     other = T[lang]["other"]
     return f"""<!doctype html>
 <html lang="{lang}">

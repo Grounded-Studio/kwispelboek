@@ -243,7 +243,7 @@ MORE_GUIDES = [
             "title": "Gezond gewicht van je kat of hond: zo check je het | Kwispelboek",
             "h1": "Heeft je hond of kat een gezond gewicht? Zo check je het",
             "short": "Gezond gewicht",
-            "desc": "Heeft je kat of hond een gezond gewicht? Met de Body Condition Score van de WSAVA (1 tot 9) zie je of je dier te dun, ideaal of te zwaar is. Tabel per score, FAQ en tips.",
+            "desc": "Heeft je hond of kat een gezond gewicht? Met de Body Condition Score van de WSAVA (1 tot 9) zie je of je dier te dun, ideaal of te zwaar is.",
             "intro": "Dierenartsen kijken niet alleen naar de weegschaal, maar ook naar de lichaamsconditie: de Body Condition Score (BCS). De wereldwijde dierenartsenorganisatie WSAVA gebruikt een schaal van 1 tot 9. Een hond zit ideaal op 4 of 5, een kat op 5. Bij een ideale score voel je de ribben zonder dat er te veel vet over zit, en zie je van bovenaf een taille achter de ribben.",
             "table": (["Score", "Hond (WSAVA)", "Kat (WSAVA)"], [
                 ["1–3: te dun", "Ribben, wervels en bekken goed zichtbaar of makkelijk voelbaar; geen voelbaar vet", "Ribben zichtbaar of makkelijk voelbaar; weinig tot geen vet"],
