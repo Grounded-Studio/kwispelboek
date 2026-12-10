@@ -55,7 +55,7 @@
 - [Huisdier vermist: wat moet je doen?](https://kwispelboek.app/gidsen/huisdier-vermist-wat-te-doen/): Hond of kat kwijt? Waar je een vermist dier meldt, hoe je zoekt, waarom de chipregistratie moet kloppen en wat je doet als je een dier vindt.
 
 ## Video (Dutch)
-- [Zo werkt Kwispelboek](https://kwispelboek.app/video/): Bekijk in anderhalve minuut hoe Kwispelboek je helpt herinneren aan ontworming, vaccinaties, medicijnen en gewicht van je hond, kat of konijn.
+- [Zo werkt Kwispelboek](https://kwispelboek.app/video/): Bekijk in anderhalve minuut hoe Kwispelboek je helpt met ontworming, vaccinaties, de dagelijkse routine en de dierenarts van je hond, kat of konijn.
 
 ## Tools, species pages and checklists (English)
 - [How old is your dog or cat in human years?](https://wagbook.app/tools/pet-age-in-human-years/): Convert your dog’s or cat’s age into human years, with a chart of dog years and cat years from 1 to 16. For dogs, size matters too.
