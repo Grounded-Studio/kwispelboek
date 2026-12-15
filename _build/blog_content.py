@@ -699,8 +699,8 @@ ARTICLES = [
   "nl": {
    "slug": "medicijnen-geven-aan-je-huisdier",
    "title": "Medicijnen geven aan je huisdier: zo vergeet je geen dosis",
-   "seo": "Medicijnen geven aan je huisdier: vergeet geen dosis",  # shorter <title> (search engines show ~70 characters)
-   "desc": "Praktische tips om een medicijnkuur voor je hond, kat of konijn vol te houden: vaste tijden, een tablet ‘verstoppen’ en wat je doet als je een dosis vergeet.",
+   "seo": "Medicijnen geven aan je hond of kat: tablet en drankje",  # shorter <title> (search engines show ~70 characters)
+   "desc": "Zo geef je je hond of kat een tablet of vloeibare medicatie, houd je een kuur vol en weet je wat je doet als je een dosis vergeet.",
    "read": 4,
    "body": [
     ("p", "Je dierenarts schrijft een kuur voor: twee keer per dag een tablet, zeven dagen lang. Klinkt simpel, tot het dag vier is, het druk is en je niet meer weet of je ’s ochtends wel hebt gegeven. Met een paar gewoontes houd je het makkelijk vol."),
@@ -711,6 +711,9 @@ ARTICLES = [
     ("tip", "Zet het doosje op een vaste plek, buiten bereik van kinderen en dieren, en leg er een pen bij als je een papieren lijst gebruikt."),
     ("h2", "Een tablet ‘verstoppen’"),
     ("ul", ["Veel honden nemen een tablet in een stukje kaas, worst of een speciaal snoepje voor medicijnen.", "Bij katten werkt een beetje natvoer of pasta soms, maar katten zijn kritisch. Vraag je dierenarts of het tablet gebroken of verpulverd mag worden; dat mag lang niet altijd.", "Lukt het niet, laat je dierenarts dan voordoen hoe je een tablet direct ingeeft. Er bestaan ook tabletgevers."]),
+    ("h2", "Vloeibare medicatie toedienen"),
+    ("p", "Krijg je een drankje mee, dan zit er meestal een doseerspuitje (zonder naald) bij. Daarmee geef je de juiste hoeveelheid makkelijker dan met een lepel."),
+    ("ul", ["Trek precies de voorgeschreven hoeveelheid op en houd je dier rustig vast, bijvoorbeeld zittend naast je.", "Steek het spuitje opzij in de bek, in de ruimte achter de hoektand, en spuit langzaam in kleine beetjes zodat je dier tussendoor kan slikken.", "Houd de kop recht of iets omhoog, maar kantel hem niet ver achterover: dan kan je dier zich verslikken.", "Beloon je dier daarna met aandacht of iets lekkers en spoel het spuitje schoon. Mag het drankje door het eten? Vraag het eerst aan je dierenarts."]),
     ("h2", "Een dosis vergeten?"),
     ("p", "Geef nooit uit jezelf een dubbele dosis om het in te halen. Wat wel verstandig is, hangt af van het medicijn: soms geef je hem zodra je het merkt, soms sla je hem over. Staat het niet in de bijsluiter, bel dan even je dierenarts."),
     ("h2", "Maak de kuur af"),
@@ -723,6 +726,7 @@ ARTICLES = [
   "en": {
    "slug": "giving-your-pet-medication",
    "title": "Giving your pet medication: never miss a dose",
+   "seo": "Giving your dog or cat medication: tablets and liquids",  # shorter <title> (search engines show ~70 characters)
    "desc": "Practical tips to keep up a course of medication for your dog, cat or rabbit: fixed times, hiding a tablet and what to do if you forget a dose.",
    "read": 4,
    "body": [
@@ -734,6 +738,9 @@ ARTICLES = [
     ("tip", "Keep the box in a fixed place, out of reach of children and pets, and put a pen next to it if you use a paper list."),
     ("h2", "Hiding a tablet"),
     ("ul", ["Many dogs take a tablet in a piece of cheese, sausage or a special pill treat.", "With cats a bit of wet food or paste sometimes works, but cats are picky. Ask your vet whether the tablet may be split or crushed; that is often not allowed.", "If it doesn’t work, ask your vet to show you how to give a tablet directly. Pill givers exist too."]),
+    ("h2", "Giving liquid medicine"),
+    ("p", "If you get a liquid medicine, it usually comes with a dosing syringe (no needle). That gives the right amount more easily than a spoon."),
+    ("ul", ["Draw up exactly the prescribed amount and hold your pet calmly, for example sitting next to you.", "Slide the syringe into the side of the mouth, in the gap behind the canine tooth, and squirt slowly in small amounts so your pet can swallow in between.", "Keep the head level or slightly raised, but don’t tilt it far back: your pet could choke.", "Reward your pet afterwards with attention or a treat and rinse the syringe. Can the liquid go in the food? Ask your vet first."]),
     ("h2", "Forgot a dose?"),
     ("p", "Never give a double dose on your own to catch up. What is sensible depends on the medicine: sometimes you give it as soon as you notice, sometimes you skip it. If the leaflet doesn’t say, give your vet a quick call."),
     ("h2", "Finish the course"),
