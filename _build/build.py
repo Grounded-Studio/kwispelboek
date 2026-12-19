@@ -16,6 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from blog_content import ARTICLES, BLOG_T, DATE as BLOG_DATE  # noqa: E402
 import extra  # noqa: E402
 import guides  # noqa: E402
+import tag_page  # noqa: E402
 ARTICLES = [a for a in ARTICLES if a["key"] not in guides.MOVED]  # these topics live on as guides
 
 CSS_V = "8"
@@ -43,7 +44,7 @@ EN_SITE = SITE.parent / "wagbook-site"
 # Real reviews only, supplied by the owner: [("quote", "name, place"), ...]. Empty list = no section.
 REVIEWS = {"nl": [], "en": []}
 
-UPDATED = {"nl": "5 december 2026", "en": "5 December 2026"}
+UPDATED = {"nl": "20 december 2026", "en": "20 December 2026"}
 MAIL = "contact@grounded-studio.app"
 
 PLAY_URL = "https://play.google.com/store/apps/details?id=groundedstudio.kwispelboek.app"
@@ -115,6 +116,9 @@ T = {
    ("🎉", "amber", "Verjaardagen met feestkaartje", "Op de verjaardag of adoptiedag een feestkaart op Vandaag, en een vrolijk kaartje om te delen.", False),
    ("📱", "sage", "Widgets op je beginscherm", "Een groot en een klein widget met je voortgang, je dieren en wat het eerst moet. Afvinken kan direct op de widget, zonder de app te openen.", False),
    ("✈️", "", "Reischecklist", "Op vakantie met je dier? Zie in één oogopslag of chip, paspoort en rabiësvaccinatie op tijd in orde zijn.", False),
+   ("📍", "", "Slimme penning", "Wie je dier vindt, scant de penning of houdt de telefoon ertegen en ziet de foto van je dier en hoe je bereikbaar bent. Deelt de vinder de locatie, dan krijg jij een melding met de plek op de kaart. Werkt met een QR-sticker of NFC-chip; de kant-en-klare penning komt binnenkort.", False),
+   ("🩺", "amber", "Klachtenmonitor", "Braken, jeuk of mank lopen? Noteer het in een paar tikken en zie alles in een kalender. Vaker dezelfde klacht in een week? Kwispel zegt het je.", False),
+   ("🔎", "", "Patronen en verslag voor de dierenarts", "Kwispel zoekt naar patronen in de klachten, zoals jeuk na nieuw voer of braken vooral ’s ochtends, en maakt er een verslag van voor de dierenarts.", True),
    ("🏷️", "sage", "Halsband-QR", "Print een QR-sticker voor de penning. Wie je dier vindt, scant hem met een gewone telefooncamera en kan je meteen bellen. Je nummer staat in de code zelf, niet online.", False),
    ("📣", "", "Vermist-poster", "Is je dier zoek? Maak in een minuut een poster met foto, kenmerken en je telefoonnummer om te printen of te delen.", False),
    ("📝", "sage", "Dagboek", "Spuugde, mank, ander voer? Schrijf het op met datum en eventueel een foto. Handig als de dierenarts vraagt sinds wanneer, en de laatste notities staan ook in de PDF.", False),
@@ -242,6 +246,9 @@ T = {
    ("🎉", "amber", "Birthdays with a party card", "On a birthday or adoption day a party card on Today, and a cheerful card to share.", False),
    ("📱", "sage", "Home screen widgets", "A large and a small widget with your progress, your pets and what comes first. Tick things off right on the widget, without opening the app.", False),
    ("✈️", "", "Travel checklist", "Going abroad with your pet? See at a glance whether microchip, passport and rabies vaccination are in order in time.", False),
+   ("📍", "", "Smart tag", "Whoever finds your pet scans the tag or holds their phone to it and sees your pet's photo and how to reach you. If they share the location, you get an alert with the spot on the map. Works with a QR sticker or NFC chip; the ready-made tag is coming soon.", False),
+   ("🩺", "amber", "Symptom tracker", "Vomiting, itching or limping? Log it in a few taps and see it all in a calendar. The same symptom several times in a week? Kwispel tells you.", False),
+   ("🔎", "", "Patterns and a report for the vet", "Kwispel looks for patterns in the symptoms, like itching after a new food or vomiting mostly in the morning, and turns them into a report for the vet.", True),
    ("🏷️", "sage", "Collar QR", "Print a QR sticker for the tag. Whoever finds your pet scans it with any phone camera and can call you straight away. Your number is inside the code, not online.", False),
    ("📣", "", "Missing poster", "Pet gone missing? Make a poster with photo, markings and your phone number in a minute, to print or share.", False),
    ("📝", "sage", "Diary", "Threw up, limping, new food? Write it down with a date and a photo if you like. Handy when the vet asks since when, and recent notes are included in the PDF.", False),
@@ -317,7 +324,7 @@ PRIVACY = {
   "desc": "Privacybeleid van Kwispelboek, het huisdier-logboek van Grounded Studio. Geen account, geen advertenties, geen tracking. Je gegevens staan op je telefoon.",
   "h1": "Privacybeleid",
   "meta": f"Laatst bijgewerkt: {UPDATED['nl']} · Grounded Studio, Nederland",
-  "summary": "Kort gezegd: wat je invoert staat op je eigen telefoon. Alleen als je zelf kiest voor Samen bijhouden, gaan je gegevens versleuteld naar onze server; wij kunnen ze niet lezen. En alleen als je zelf iets scant met AI, gaat die ene foto naar Google. Geen account, geen advertenties, geen tracking.",
+  "summary": "Kort gezegd: wat je invoert staat op je eigen telefoon. Alleen als je zelf kiest voor Samen bijhouden, gaan je gegevens versleuteld naar onze server; wij kunnen ze niet lezen. En alleen als je zelf iets scant met AI, gaat die ene foto naar Google. Maak je een slimme penning, dan staat de vinderspagina van je dier online. Geen account, geen advertenties, geen tracking.",
   "sections": [
    ("Wie zijn wij", ["Kwispelboek (in het Engels: Wagbook) is een app van Grounded Studio uit Nederland. Voor vragen over privacy kun je mailen naar <a href=\"mailto:%s\">%s</a>." % (MAIL, MAIL)]),
    ("Opgeslagen op je telefoon", ["Je hebt geen account nodig. Alles wat je invoert, zoals dieren, vaccinaties, medicijnen, dierenartsbezoeken, gewicht, reizen, foto’s en je eigen naam en telefoonnummer, wordt op deze telefoon opgeslagen. Gebruik je Samen bijhouden en scannen met AI niet, dan gaat er niets naar ons toe."]),
@@ -326,8 +333,9 @@ PRIVACY = {
    ("Herinneringen en widget", ["Herinneringen worden op je telefoon zelf ingepland. De widget op je beginscherm toont gegevens uit de app op je eigen telefoon. Daarvoor wordt niets naar ons verstuurd."]),
    ("Delen en PDF’s", ["Een PDF (bijvoorbeeld voor de dierenarts of de oppas), een vermist-poster of een back-upbestand gaat alleen naar de plek waar jij het zelf naartoe stuurt of opslaat. Staat de Android-back-up aan in je telefooninstellingen, dan kan Android ook een kopie van de app-gegevens in je eigen Google-account bewaren."]),
    ("Scannen met AI (optioneel, PRO)", ["Alleen als je zelf kiest om een dierenpaspoort, vaccinatiesticker, rekening of medicijnetiket te scannen, gaat die ene foto via een beveiligde verbinding naar onze server (Cloudflare) en van daar naar Google (de betaalde Gemini API) om de tekst te lezen. Onze server slaat de foto niet op. Google gebruikt gegevens uit de betaalde Gemini API niet om zijn producten te verbeteren en bewaart ze maximaal 55 dagen om misbruik op te sporen (<a href='https://ai.google.dev/gemini-api/docs/usage-policies' rel='noopener'>voorwaarden van Google</a>). Je controleert het resultaat altijd voordat er iets wordt opgeslagen. Voordat je voor het eerst scant, vraagt de app je toestemming."]),
+   ("Slimme penning (optioneel)", ["Alleen als je zelf een slimme penning aanmaakt of koppelt, zet de app een vinderspagina op onze server (Cloudflare, in Europa). Op die pagina staat wat een vinder nodig heeft: de naam, soort en foto van je dier, je notitie voor de vinder, je voornaam en, alleen als je dat zelf aanzet, je telefoonnummer. Iedereen met de code of de penning kan die pagina zien; dat is de bedoeling.", "Opent iemand de pagina, dan noteren we alleen het tijdstip. De locatie van een vinder slaan we alleen op als de vinder zelf op de knop drukt om die te delen, samen met het bericht en nummer als de vinder die invult. Die meldingen zie alleen jij in de app, en ze worden na 30 dagen automatisch gewist. Wij volgen je dier niet: de penning heeft geen GPS en zendt niets uit.", "Koppel je de penning los in de app, dan wissen we meteen de pagina en alle meldingen. Een gekochte penning blijft daarna bestaan zonder gegevens, zodat hij later opnieuw gekoppeld kan worden."]),
    ("Aankopen", ["Kwispelboek PRO koop je via Google Play. Google regelt de betaling; de app krijgt alleen te zien of PRO actief is. Wij ontvangen geen betaalgegevens."]),
-   ("Toestemmingen", ["De app vraagt alleen wat nodig is: toestemming voor meldingen (herinneringen) en internet (scannen met AI, aankopen en Samen bijhouden). Foto’s maak of kies je via de standaardcamera en fotokiezer van Android; de app krijgt alleen de foto die jij kiest."]),
+   ("Toestemmingen", ["De app vraagt alleen wat nodig is: toestemming voor meldingen (herinneringen), internet (scannen met AI, aankopen, Samen bijhouden en de slimme penning) en NFC (alleen om een penning te lezen of te beschrijven als je hem tegen je telefoon houdt). Foto’s maak of kies je via de standaardcamera en fotokiezer van Android; de app krijgt alleen de foto die jij kiest."]),
    ("Deze website", ["We tellen bezoeken aan kwispelboek.app met Cloudflare Web Analytics, zonder cookies: welke pagina is bekeken, van welke site je kwam, browser, type apparaat, land en hoe snel de pagina laadde. Cloudflare gebruikt geen cookies of fingerprinting en maakt geen profiel van je; wij zien alleen totalen. Dit gaat over de website, niet over de app."]),
    ("Je gegevens verwijderen", ["<strong>Op je telefoon:</strong> via Instellingen → Alle gegevens verwijderen wis je alles van deze telefoon. De app verwijderen doet hetzelfde.", "<strong>Op de server (Samen bijhouden):</strong> open Kwispelboek, ga naar Instellingen → Samen bijhouden en kies <em>Stoppen met delen</em>. Deze telefoon wordt dan ontkoppeld. Stopt de laatste gekoppelde telefoon, dan wissen we meteen alle gegevens van jullie huishouden van de server. Huishoudens die ruim een jaar niet gebruikt zijn, wissen we automatisch.", "<strong>Liever per mail?</strong> Stuur je koppelcode naar <a href=\"mailto:%s\">%s</a> met de vraag om je gegevens te wissen. We wissen dan binnen 30 dagen het hele huishouden van de server. Er worden geen gegevens bewaard." % (MAIL, MAIL)], "wissen"),
    ("Kinderen", ["Kwispelboek is niet speciaal voor kinderen gemaakt en vraagt niemand om persoonsgegevens."]),
@@ -340,7 +348,7 @@ PRIVACY = {
   "desc": "Privacy policy of Wagbook (Kwispelboek), the pet health log by Grounded Studio. No account, no ads, no tracking. Your data lives on your phone.",
   "h1": "Privacy policy",
   "meta": f"Last updated: {UPDATED['en']} · Grounded Studio, the Netherlands",
-  "summary": "In short: what you enter lives on your own phone. Only if you choose Share with your household does your data go to our server, encrypted; we cannot read it. And only if you scan something with AI does that one photo go to Google. No account, no ads, no tracking.",
+  "summary": "In short: what you enter lives on your own phone. Only if you choose Share with your household does your data go to our server, encrypted; we cannot read it. And only if you scan something with AI does that one photo go to Google. If you make a smart tag, your pet's finder page is online. No account, no ads, no tracking.",
   "sections": [
    ("Who we are", ["Wagbook (Kwispelboek in Dutch) is an app by Grounded Studio from the Netherlands. For privacy questions, email <a href=\"mailto:%s\">%s</a>." % (MAIL, MAIL)]),
    ("Stored on your phone", ["You don’t need an account. Everything you enter, such as pets, vaccinations, medication, vet visits, weights, trips, photos and your own name and phone number, is stored on this phone. If you don’t use Share with your household or AI scanning, nothing is sent to us."]),
@@ -349,8 +357,9 @@ PRIVACY = {
    ("Reminders and widget", ["Reminders are scheduled on your phone itself. The home screen widget shows data from the app on your own phone. Nothing is sent to us for this."]),
    ("Sharing and PDFs", ["A PDF (for example for the vet or a pet sitter), a missing poster or a backup file goes only where you send or save it yourself. If Android backup is switched on in your phone settings, Android may also keep a copy of the app data in your own Google account."]),
    ("Scanning with AI (optional, PRO)", ["Only when you choose to scan a pet passport, vaccine sticker, invoice or medicine label, that one photo is sent over a secure connection to our server (Cloudflare) and from there to Google (the paid Gemini API) to read the text. Our server does not store the photo. Google does not use data from the paid Gemini API to improve its products and keeps it for at most 55 days to detect abuse (<a href='https://ai.google.dev/gemini-api/docs/usage-policies' rel='noopener'>Google’s terms</a>). You always check the result before anything is saved. The app asks for your consent before your first scan."]),
+   ("Smart tag (optional)", ["Only if you create or link a smart tag yourself does the app put a finder page on our server (Cloudflare, in Europe). That page shows what a finder needs: your pet's name, species and photo, your note for the finder, your first name and, only if you turn it on, your phone number. Anyone with the code or the tag can see that page; that's the point.", "When someone opens the page, we only record the time. We only store a finder's location when the finder taps the button to share it, together with the message and number if the finder fills them in. Only you see those alerts in the app, and they are deleted automatically after 30 days. We don't track your pet: the tag has no GPS and transmits nothing.", "Unlink the tag in the app and we delete the page and all alerts right away. A bought tag then stays without any data, so it can be linked again later."]),
    ("Purchases", ["Wagbook PRO is bought through Google Play. Google handles the payment; the app only learns whether PRO is active. We receive no payment details."]),
-   ("Permissions", ["The app only asks for what it needs: permission for notifications (reminders) and internet (AI scanning, purchases and Share with your household). You take or pick photos through Android’s standard camera and photo picker; the app only receives the photo you choose."]),
+   ("Permissions", ["The app only asks for what it needs: permission for notifications (reminders), internet (AI scanning, purchases, Share with your household and the smart tag) and NFC (only to read or write a tag when you hold it to your phone). You take or pick photos through Android’s standard camera and photo picker; the app only receives the photo you choose."]),
    ("This website", ["We count visits to wagbook.app and kwispelboek.app with Cloudflare Web Analytics, without cookies: which page was viewed, the site you came from, browser, device type, country and how fast the page loaded. Cloudflare does not use cookies or fingerprinting and does not build a profile of you; we only see totals. This is about the website, not the app."]),
    ("Deleting your data", ["<strong>On your phone:</strong> Settings → Delete all data removes everything from this phone. Uninstalling the app does the same.", "<strong>On the server (Share with your household):</strong> open Wagbook, go to Settings → Share with your household and choose <em>Stop sharing</em>. This phone is then unlinked. When the last linked phone stops, we immediately delete all of your household’s data from the server. Households unused for more than a year are deleted automatically.", "<strong>Prefer email?</strong> Send your household code to <a href=\"mailto:%s\">%s</a> asking us to delete your data. We delete the whole household from the server within 30 days. No data is kept." % (MAIL, MAIL)], "delete"),
    ("Children", ["Wagbook is not made specifically for children and does not ask anyone for personal data."]),
@@ -410,6 +419,7 @@ def menu_links(lang, home):
         (extra.TX[lang]["tools_path"], extra.TX[lang]["tools"]),
         (extra.TX[lang]["species_path"], extra.TX[lang]["species"]),
         (extra.TX[lang]["lists_path"], extra.TX[lang]["lists"]),
+        (tag_page.TX[lang]["path"], tag_page.TX[lang]["menu"]),
         ("/video/" if lang == "nl" else "/en/video/", "Video"),
     ]
     return items
@@ -455,7 +465,7 @@ def footer(lang):
     return f"""<footer>
   <div class="wrap">
     <span>© 2026 {t['name']} · {t['foot_by']} <a href="https://grounded-studio.app/">Grounded Studio</a></span>
-    <nav aria-label="Footer"><a href="{guides.TX[lang]['path']}">{guides.TX[lang]['name']}</a><a href="{BLOG_T[lang]['path']}">Blog</a><a href="{extra.TX[lang]['tools_path']}">{extra.TX[lang]['tools']}</a><a href="{extra.TX[lang]['species_path']}">{extra.TX[lang]['species']}</a><a href="{extra.TX[lang]['lists_path']}">{extra.TX[lang]['lists']}</a><a href="{'/video/' if lang == 'nl' else '/en/video/'}">Video</a><a href="{t['privacy']}">{t['foot_privacy']}</a><a href="mailto:{MAIL}">{t['foot_contact']}</a><a href="https://grounded-studio.app/">Grounded Studio</a><a href="https://linktr.ee/grounded_studio">{'Alle links' if lang == 'nl' else 'All links'}</a></nav>
+    <nav aria-label="Footer"><a href="{tag_page.TX[lang]['path']}">{tag_page.TX[lang]['menu']}</a><a href="{guides.TX[lang]['path']}">{guides.TX[lang]['name']}</a><a href="{BLOG_T[lang]['path']}">Blog</a><a href="{extra.TX[lang]['tools_path']}">{extra.TX[lang]['tools']}</a><a href="{extra.TX[lang]['species_path']}">{extra.TX[lang]['species']}</a><a href="{extra.TX[lang]['lists_path']}">{extra.TX[lang]['lists']}</a><a href="{'/video/' if lang == 'nl' else '/en/video/'}">Video</a><a href="{t['privacy']}">{t['foot_privacy']}</a><a href="mailto:{MAIL}">{t['foot_contact']}</a><a href="https://grounded-studio.app/">Grounded Studio</a><a href="https://linktr.ee/grounded_studio">{'Alle links' if lang == 'nl' else 'All links'}</a></nav>
   </div>
 </footer>
 <script>
@@ -613,6 +623,7 @@ def home(lang):
   <div class="wrap">
     <div class="head"><span class="eyebrow">{t['feat_eyebrow']}</span><h2>{escape(t['feat_title'])}</h2><p class="lead">{escape(t['feat_lead'])}</p></div>
     <div class="grid">{reasons}</div>
+    <a class="post-cta" href="{tag_page.TX[lang]['path']}" style="text-decoration:none;color:inherit;margin-top:28px"><img src="/assets/img/kwispel-happy.svg" alt="" width="96" height="96" loading="lazy"><div><span class="eyebrow">{'Nieuw' if lang == 'nl' else 'New'}</span><h2>{'Slimme penning: dier kwijt, snel weer thuis' if lang == 'nl' else 'Smart tag: pet lost, home again fast'}</h2><p>{'Wie je dier vindt, scant de penning en jij krijgt een melding met de plek op de kaart. Nu in de app, de kant-en-klare penning komt binnenkort.' if lang == 'nl' else 'Whoever finds your pet scans the tag and you get an alert with the spot on the map. In the app now, the ready-made tag is coming soon.'}</p><span class="btn btn-primary">{'Bekijk hoe het werkt' if lang == 'nl' else 'See how it works'} →</span></div></a>
     <details class="all-feats"><summary>{t['all_feats'].format(n=len(t['features']))}</summary><div class="grid">{feats}</div></details>
   </div>
 </section>
@@ -844,7 +855,7 @@ MANIFEST = {
 }
 
 SITEMAP_URLS = [("/", "/en/", site_lastmod()), ("/privacy/", "/en/privacy/", BLOG_DATE), ("/blog/", "/en/blog/", site_lastmod())] + [
-    (f"/blog/{a['nl']['slug']}/", f"/en/blog/{a['en']['slug']}/", art_date(a)) for a in ARTICLES] + guides.pages() + extra.pages()
+    (f"/blog/{a['nl']['slug']}/", f"/en/blog/{a['en']['slug']}/", art_date(a)) for a in ARTICLES] + guides.pages() + extra.pages() + tag_page.pages()
 
 
 def page_lastmod(root, rel, fallback):
@@ -982,6 +993,7 @@ for a in ARTICLES:
     write(f"blog/{a['nl']['slug']}/index.html", article("nl", a))
     write_en(f"blog/{a['en']['slug']}/index.html", article("en", a))
 extra.build(sys.modules[__name__])
+tag_page.build(sys.modules[__name__])
 guides.build(sys.modules[__name__], extra)
 write("llms.txt", llms_txt())
 out(EN_SITE / "llms.txt", nl_links(llms_txt()))
