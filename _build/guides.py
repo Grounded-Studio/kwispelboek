@@ -63,7 +63,7 @@ GUIDES = [
                            ("/en/checklists/new-puppy/", "Checklist: new puppy")]},
         "nl": {
             "slug": "hoe-vaak-ontwormen-hond-kat",
-            "title": "Hoe vaak moet je je hond of kat ontwormen? | Kwispelboek",
+            "title": "Hoe vaak ontwormen? Hond, kat, pup en kitten | Kwispelboek",
             "h1": "Hoe vaak moet je je hond of kat ontwormen?",
             "short": "Hoe vaak ontwormen?",
             "desc": "Hoe vaak ontworm je een pup, kitten of volwassen hond of kat? Het advies van ESCCAP op een rij, met een overzichtstabel en veelgestelde vragen.",
@@ -102,6 +102,7 @@ GUIDES = [
                 ("Hoe vaak moet ik mijn volwassen hond ontwormen?", "Volgens ESCCAP gemiddeld 4 keer per jaar. Met jonge kinderen of iemand met een verminderde afweer in huis is vaker raadzaam, tot maandelijks. Je dierenarts stemt het af op je hond."),
                 ("Hoe vaak moet ik mijn kat ontwormen?", "Ook voor een volwassen kat is het uitgangspunt gemiddeld 4 keer per jaar. Kittens ontworm je vanaf 21 dagen oud elke 14 dagen, tot 14 dagen na het spenen."),
                 ("Wanneer ontworm je een pup voor het eerst?", "ESCCAP adviseert te beginnen als de pup 14 dagen oud is, en daarna elke 14 dagen tot 14 dagen na het spenen. Het moederdier wordt tegelijk behandeld."),
+                ("Hoe vaak moet je een kitten ontwormen?", "Volgens ESCCAP vanaf 21 dagen oud elke 14 dagen tegen spoelwormen, tot 14 dagen na het spenen. Het moederdier wordt op dezelfde momenten behandeld. Haal je een kitten in huis, vraag dan wanneer er voor het laatst ontwormd is en met welk middel."),
                 ("Kan ik in plaats van ontwormen de ontlasting laten onderzoeken?", "Ja. Regelmatig ontlastingsonderzoek is volgens ESCCAP een alternatief. Bij een positieve uitslag moet je dier wel ontwormd worden."),
                 ("Waarom vaker ontwormen als er kleine kinderen zijn?", "Spoelwormen kunnen ook mensen besmetten. Daarom adviseert ESCCAP in die huishoudens vaker te ontwormen, tot zelfs maandelijks."),
             ],
@@ -109,7 +110,7 @@ GUIDES = [
         },
         "en": {
             "slug": "how-often-deworm-dog-cat",
-            "title": "How often should you deworm your dog or cat? | Wagbook",
+            "title": "How often to deworm? Dog, cat, puppy and kitten | Wagbook",
             "h1": "How often should you deworm your dog or cat?",
             "short": "How often to deworm?",
             "desc": "How often should you deworm a puppy, kitten, adult dog or cat? The ESCCAP advice in one place, with a summary table and frequently asked questions.",
@@ -148,6 +149,7 @@ GUIDES = [
                 ("How often should I deworm my adult dog?", "According to ESCCAP, on average 4 times a year. With young children or someone with weakened immunity at home, more often is advisable, up to monthly. Your vet will tailor it to your dog."),
                 ("How often should I deworm my cat?", "For an adult cat the starting point is also on average 4 times a year. Kittens are dewormed from 21 days old every 14 days, until 14 days after weaning."),
                 ("When do you deworm a puppy for the first time?", "ESCCAP advises starting when the puppy is 14 days old, then every 14 days until 14 days after weaning. The mother is treated at the same time."),
+                ("How often should you deworm a kitten?", "According to ESCCAP, from 21 days old every 14 days against roundworm, until 14 days after weaning. The mother is treated at the same times. Bringing home a kitten? Ask when it was last dewormed and with which product."),
                 ("Can I have my pet’s faeces tested instead of deworming?", "Yes. Regular faecal testing is an alternative according to ESCCAP. If the result is positive, your pet does need to be dewormed."),
                 ("Why deworm more often when there are young children?", "Roundworms can also infect people. That is why ESCCAP advises deworming more often in those households, up to monthly."),
             ],
