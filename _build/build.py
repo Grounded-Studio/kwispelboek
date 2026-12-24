@@ -84,7 +84,7 @@ T = {
    ("🎁", "sage", "Gratis en zonder advertenties", "Tot 2 dieren gratis, zonder account. PRO voor meer dieren, PDF’s en scannen met AI."),
   ],
   "all_feats": "Alle {n} functies bekijken",
-  "video_eyebrow": "Video", "video_title": "Zo werkt Kwispelboek in anderhalve minuut", "video_more": "Meer over de video",
+  "video_eyebrow": "Video", "video_title": "Eén dag met Bommel, in een minuut", "video_more": "Meer over de video",
   "reviews_eyebrow": "Reviews", "reviews_title": "Wat baasjes zeggen",
   "features": [
    ("☀️", "", "Vandaag in één oogopslag", "Bovenaan staat wat er nog te doen is, zoals ‘Nog te doen: 2× eten · 3× uitlaten’. Tik erop voor de lijst van vandaag. Daaronder ‘Nu doen’ op volgorde van belang en een balk met de hele week. Voor al je dieren samen.", False),
@@ -214,7 +214,7 @@ T = {
    ("🎁", "sage", "Free and without ads", "Up to 2 pets for free, no account. PRO for more pets, PDFs and AI scanning."),
   ],
   "all_feats": "See all {n} features",
-  "video_eyebrow": "Video", "video_title": "How Wagbook works", "video_more": "More about the video",
+  "video_eyebrow": "Video", "video_title": "A day with Bommel, in a minute", "video_more": "More about the video",
   "reviews_eyebrow": "Reviews", "reviews_title": "What pet owners say",
   "features": [
    ("☀️", "", "Today at a glance", "At the top it says what is still to do, like ‘Still to do: 2× food · 3× walk’. Tap it for the list of today. Below, ‘To do now’ with the most important first and a strip with the whole week. For all your pets together.", False),
