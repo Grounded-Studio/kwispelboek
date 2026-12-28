@@ -599,7 +599,9 @@ def home(lang):
     kw = "".join(f'<figure class="kw-{m}"><img src="/assets/img/kwispel-{m}.svg" alt="{escape(t['kw_alt'])}: {escape(n.lower())}" width="150" height="150" loading="lazy">'
                  f'<figcaption><b>{escape(n)}</b><span>{escape(d)}</span></figcaption></figure>' for m, n, d in t["kw"])
 
-    return head(lang, t["title"], t["desc"], t["path"], other["path"], lang, extra) + header(lang, t["path"], other["path"]) + f"""<main id="main">
+    css = f'<link rel="stylesheet" href="/assets/site.css?v={CSS_V}">'
+    kwispel = '\n<link rel="stylesheet" href="/assets/kwispel.css?v=1">\n<script src="/assets/kwispel.js?v=1" defer></script>'  # Kwispel, alive: home page only
+    return head(lang, t["title"], t["desc"], t["path"], other["path"], lang, extra).replace(css, css + kwispel) + header(lang, t["path"], other["path"]) + f"""<main id="main">
 <section class="hero" style="padding-top:48px">
   <div class="wrap">
     <div>
